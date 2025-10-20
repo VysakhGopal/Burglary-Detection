@@ -1,31 +1,19 @@
 feature,importance
-worst perimeter,0.36808825
-worst radius,0.29544854
-worst concave points,0.054749846
-mean concave points,0.052664537
-worst compactness,0.028197624
-texture error,0.026173413
-worst area,0.024356138
-mean area,0.017230377
-worst texture,0.01717668
-compactness error,0.016184183
-perimeter error,0.01117339
-worst concavity,0.01039915
-mean texture,0.009673132
-worst smoothness,0.009261552
-area error,0.009186494
-radius error,0.009177082
-concave points error,0.0086142365
-smoothness error,0.0067191916
-mean smoothness,0.006153885
-worst symmetry,0.0047495756
-mean fractal dimension,0.0033742562
-symmetry error,0.003008069
-mean concavity,0.0026625972
-mean compactness,0.002048338
-mean symmetry,0.0014881735
-concavity error,0.0009557642
-worst fractal dimension,0.00070718897
-fractal dimension error,0.00037836388
-mean radius,0.0
-mean perimeter,0.0
+Distance_to_Police_km,0.0
+Previous_Breakins,0.0
+Suspected_Number_of_Intruders,0.0
+Estimated_Loss_Rs,0.0
+District_encoded,0.0
+Region_encoded,0.0
+House_Type_encoded,0.0
+Day_Type_encoded,0.0
+Residents_Present_encoded,0.0
+Entry_Method_encoded,0.0
+Weapon_Used_encoded,0.0
+Property_Stolen_encoded,0.0
+CCTV_Available_encoded,0.0
+Night_Light_encoded,0.0
+Household_Income_Bracket_encoded,0.0
+Month,0.0
+Day_of_Week,0.0
+Hour,0.0

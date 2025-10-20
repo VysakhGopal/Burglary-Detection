@@ -1,0 +1,21 @@
+Case_ID,Date,Time,District,Region,House_Type,Day_Type,Residents_Present,Entry_Method,Weapon_Used,Property_Stolen,CCTV_Available,Distance_to_Police_km,Previous_Breakins,Suspected_Number_of_Intruders,Estimated_Loss_Rs,Household_Income_Bracket,Night_Light,Arrest_Made
+B011,2025-08-12,02:20,Ernakulam,Kakkanad,Detached House,Weekday,0,Forced Door,Crowbar,Gold,Yes,6.2,No,2,120000,High,Yes,No
+B012,2025-07-30,23:50,Thiruvananthapuram,Pattom,Apartment,Weekday,1,Window Break,Knife,Electronics,No,3.5,Yes,1,45000,Medium,Yes,Yes
+B013,2025-09-02,03:40,Kozhikode,Beypore,Villa,Weekend,4,Unlocked Door,None,Money,Yes,8.9,No,1,20000,High,No,No
+B014,2025-06-18,01:15,Kollam,Chavara,Detached House,Weekday,0,Roof Entry,Rod,Gold,No,12.0,Yes,3,175000,Medium,No,No
+B015,2025-05-22,22:30,Thrissur,Ollur,Apartment,Weekend,2,Forced Door,Screwdriver,Documents,Yes,2.1,No,2,8000,Low,Yes,Yes
+B016,2025-08-03,04:05,Alappuzha,Cherthala,Detached House,Weekday,1,Window Break,None,Electronics,No,14.5,No,2,35000,Medium,No,No
+B017,2025-09-10,00:40,Kottayam,Pala,Villa,Weekday,5,Forced Door,Rod,Jewelry,Yes,1.8,Yes,4,230000,High,Yes,Yes
+B018,2025-07-11,02:55,Malappuram,Perinthalmanna,Detached House,Weekend,3,Unlocked Door,None,Money,No,9.3,No,1,10000,Low,No,No
+B019,2025-09-08,21:10,Palakkad,Chittur,Apartment,Weekday,0,Roof Entry,Hammer,Other,Yes,7.6,Yes,2,15000,Medium,No,No
+B020,2025-06-05,23:05,Kannur,Payyannur,Detached House,Weekend,2,Forced Door,None,Gold,No,20.4,No,3,90000,Medium,No,No
+B021,2025-09-07,20:24,Palakkad,Chittur,Villa,Weekday,2,Forced Door,Rope,Money,Yes,21.2,Yes,1,228753,Low,No,No
+B022,2025-08-16,20:46,Kozhikode,Vellimadukunnu,Detached House,Weekday,1,Roof Entry,Crowbar,Gold,Yes,6.9,No,1,5985,High,Yes,Yes
+B023,2025-09-20,14:46,Kottayam,Ettumanoor,Apartment,Weekend,3,Unlocked Door,Hammer,Electronics,Yes,13.0,Yes,5,52200,Medium,No,Yes
+B024,2025-06-19,11:29,Kottayam,Pala,Detached House,Weekday,3,Roof Entry,Knife,Electronics,Yes,16.9,Yes,2,199785,Medium,Yes,Yes
+B025,2025-08-24,18:07,Ernakulam,Kakkanad,Detached House,Weekend,1,Roof Entry,Knife,Gold,Yes,9.0,Yes,1,174404,Low,Yes,Yes
+B026,2025-06-18,06:01,Palakkad,Ottapalam,Apartment,Weekday,2,Window Break,Knife,Jewelry,Yes,15.5,Yes,2,152250,Medium,No,No
+B027,2025-07-12,02:26,Thrissur,Ollur,Apartment,Weekend,3,Unlocked Door,Rod,Gold,Yes,12.3,No,2,42693,Low,Yes,Yes
+B028,2025-05-14,12:31,Kottayam,Pala,Villa,Weekend,1,Window Break,Hammer,Other,Yes,13.1,No,2,96315,Low,Yes,No
+B029,2025-05-27,20:02,Alappuzha,Cherthala,Villa,Weekend,2,Unlocked Door,Hammer,Electronics,No,2.6,Yes,1,9764,Low,Yes,No
+B030,2025-07-25,17:34,Thiruvananthapuram,Pattom,Apartment,Weekend,4,Forced Door,Knife,Electronics,Yes,12.5,Yes,2,81919,High,No,No
